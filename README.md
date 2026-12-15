@@ -1,2 +1,4 @@
 # Go!vagas
 Protótipo privado de busca de vagas. Configure ADMIN_PASSWORD e SESSION_SECRET no ambiente Vercel; JOONOW_API_KEY opcional. Busca sob demanda, fontes públicas, contatos apenas explícitos, sem envio automático. Dados salvos como links no navegador. Uso comercial exige revisão de termos e autenticação multiusuário.
+
+Busca direta padrão: painéis de carreira públicos de empresas (Greenhouse, Lever, Ashby e SmartRecruiters), sem garantia de cobertura total; filtro heurístico de agências. Busca ampliada opcional: Joonow, com atribuição obrigatória. Autocomplete de municípios IBGE e catálogo inicial de cargos. Contatos, endereço e remuneração apenas se publicados; nenhum número ou salário inventado. Sem coleta de contatos privados, envio automático ou compra de APIs. Novos painéis precisam de validação de identificador e cobertura; consultar termos antes de comercialização.
